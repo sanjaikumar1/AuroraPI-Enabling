@@ -1,0 +1,16 @@
+terraform init
+
+
+✅ Import the Existing Cluster Before Applying
+Run this command once, before terraform apply:
+
+terraform import aws_rds_cluster.pg_cluster_modified pg-devdb 
+
+
+This tells Terraform to start managing the existing cluster with the name pg-devdb.
+
+terraform plan -var-file="D:\Sanjai\AWS\terraform\PI\.tfvars" -out=tfplan
+
+terraform apply tfplan
+
+terraform destroy
